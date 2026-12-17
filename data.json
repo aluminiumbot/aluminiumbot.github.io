@@ -512,9 +512,9 @@
     },
     {
         "name": "handling.cfg",
-        "size": "64532",
+        "size": "65913",
         "path": "data/",
-        "url": "https://cdn.newthingscity.app/newthings/data/handling.cfg"
+        "url": "https://aluminiumbot.github.io/handling.cfg"
     },
     {
         "name": "info.zon",
@@ -1263,9 +1263,9 @@
     },
     {
         "name": "mainV1.scm",
-        "size": "3169815",
+        "size": "3169778",
         "path": "data/script/",
-        "url": "https://aluminiumbot.github.io/mainV1.scm"
+        "url": "https://cdn.newthingscity.app/newthings/data/script/mainV1.scm"
     },
     {
         "name": "scriptv1.img",
@@ -17062,7 +17062,7 @@
     },
     {
         "name": "outfit_catalog.txt",
-        "size": "66088",
+        "size": "66307",
         "path": "newthings/outfit/",
         "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/outfit_catalog.txt"
     },
@@ -32361,6 +32361,18 @@
         "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_maskv5_019_a.tdb"
     },
     {
+        "name": "wf_med_coat_a.tdb",
+        "size": "34",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_med_coat_a.tdb"
+    },
+    {
+        "name": "wf_med_nurse_a.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_med_nurse_a.tdb"
+    },
+    {
         "name": "wf_neck1_043m_a.tdb",
         "size": "349560",
         "path": "newthings/outfit/tex/",
@@ -34917,6 +34929,48 @@
         "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_ntshop_hood_d.tdb"
     },
     {
+        "name": "wf_ntshop_hood_e.tdb",
+        "size": "34",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_ntshop_hood_e.tdb"
+    },
+    {
+        "name": "wf_ntshop_hood_f.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_ntshop_hood_f.tdb"
+    },
+    {
+        "name": "wf_ntshop_hood_g.tdb",
+        "size": "34",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_ntshop_hood_g.tdb"
+    },
+    {
+        "name": "wf_ntshop_hood_h.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_ntshop_hood_h.tdb"
+    },
+    {
+        "name": "wf_ntshop_hood_i.tdb",
+        "size": "34",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_ntshop_hood_i.tdb"
+    },
+    {
+        "name": "wf_ntshop_hood_j.tdb",
+        "size": "34",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_ntshop_hood_j.tdb"
+    },
+    {
+        "name": "wf_ntshop_hood_k.tdb",
+        "size": "34",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_ntshop_hood_k.tdb"
+    },
+    {
         "name": "wf_ntshop_polo_a.tdb",
         "size": "699080",
         "path": "newthings/outfit/tex/",
@@ -34935,6 +34989,54 @@
         "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_ntshop_polo_c.tdb"
     },
     {
+        "name": "wf_ntshop_polo_d.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_ntshop_polo_d.tdb"
+    },
+    {
+        "name": "wf_ntshop_polo_e.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_ntshop_polo_e.tdb"
+    },
+    {
+        "name": "wf_ntshop_polo_f.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_ntshop_polo_f.tdb"
+    },
+    {
+        "name": "wf_ntshop_polo_g.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_ntshop_polo_g.tdb"
+    },
+    {
+        "name": "wf_ntshop_polo_h.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_ntshop_polo_h.tdb"
+    },
+    {
+        "name": "wf_ntshop_polo_i.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_ntshop_polo_i.tdb"
+    },
+    {
+        "name": "wf_ntshop_polo_j.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_ntshop_polo_j.tdb"
+    },
+    {
+        "name": "wf_ntshop_polo_k.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_ntshop_polo_k.tdb"
+    },
+    {
         "name": "wf_ntshop_suitopen_a.tdb",
         "size": "34",
         "path": "newthings/outfit/tex/",
@@ -34945,6 +35047,18 @@
         "size": "699080",
         "path": "newthings/outfit/tex/",
         "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_ntshop_suitopen_b.tdb"
+    },
+    {
+        "name": "wf_ntshop_suitopen_c.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_ntshop_suitopen_c.tdb"
+    },
+    {
+        "name": "wf_ntshop_suitopen_d.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_ntshop_suitopen_d.tdb"
     },
     {
         "name": "wf_ntshop_suit_a.tdb",
@@ -34995,10 +35109,100 @@
         "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_ntshop_suit_h.tdb"
     },
     {
+        "name": "wf_ntshop_suit_i.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_ntshop_suit_i.tdb"
+    },
+    {
+        "name": "wf_ntshop_suit_j.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_ntshop_suit_j.tdb"
+    },
+    {
+        "name": "wf_ntshop_suit_k.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_ntshop_suit_k.tdb"
+    },
+    {
+        "name": "wf_ntshop_suit_l.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_ntshop_suit_l.tdb"
+    },
+    {
+        "name": "wf_ntshop_suit_m.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_ntshop_suit_m.tdb"
+    },
+    {
+        "name": "wf_ntshop_suit_n.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_ntshop_suit_n.tdb"
+    },
+    {
+        "name": "wf_ntshop_suit_o.tdb",
+        "size": "34",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_ntshop_suit_o.tdb"
+    },
+    {
+        "name": "wf_ntshop_suit_p.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_ntshop_suit_p.tdb"
+    },
+    {
+        "name": "wf_ntshop_suit_q.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_ntshop_suit_q.tdb"
+    },
+    {
+        "name": "wf_ntshop_suit_r.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_ntshop_suit_r.tdb"
+    },
+    {
+        "name": "wf_ntshop_suit_s.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_ntshop_suit_s.tdb"
+    },
+    {
+        "name": "wf_ntshop_suit_t.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_ntshop_suit_t.tdb"
+    },
+    {
         "name": "wf_ntshop_teefit_a.tdb",
         "size": "699080",
         "path": "newthings/outfit/tex/",
         "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_ntshop_teefit_a.tdb"
+    },
+    {
+        "name": "wf_ntshop_teefit_b.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_ntshop_teefit_b.tdb"
+    },
+    {
+        "name": "wf_ntshop_teefit_c.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_ntshop_teefit_c.tdb"
+    },
+    {
+        "name": "wf_ntshop_teefit_d.tdb",
+        "size": "34",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wf_ntshop_teefit_d.tdb"
     },
     {
         "name": "wf_ntshop_tee_a.tdb",
@@ -48903,6 +49107,18 @@
         "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_glasship_001_k.tdb"
     },
     {
+        "name": "wm_med_coat_a.tdb",
+        "size": "34",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_med_coat_a.tdb"
+    },
+    {
+        "name": "wm_med_jacket_a.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_med_jacket_a.tdb"
+    },
+    {
         "name": "wm_neck1_043_a.tdb",
         "size": "87416",
         "path": "newthings/outfit/tex/",
@@ -50193,6 +50409,60 @@
         "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_hood_d.tdb"
     },
     {
+        "name": "wm_ntshop_hood_e.tdb",
+        "size": "34",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_hood_e.tdb"
+    },
+    {
+        "name": "wm_ntshop_hood_f.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_hood_f.tdb"
+    },
+    {
+        "name": "wm_ntshop_hood_g.tdb",
+        "size": "34",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_hood_g.tdb"
+    },
+    {
+        "name": "wm_ntshop_hood_h.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_hood_h.tdb"
+    },
+    {
+        "name": "wm_ntshop_hood_i.tdb",
+        "size": "34",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_hood_i.tdb"
+    },
+    {
+        "name": "wm_ntshop_hood_j.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_hood_j.tdb"
+    },
+    {
+        "name": "wm_ntshop_hood_k.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_hood_k.tdb"
+    },
+    {
+        "name": "wm_ntshop_hood_l.tdb",
+        "size": "34",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_hood_l.tdb"
+    },
+    {
+        "name": "wm_ntshop_hood_m.tdb",
+        "size": "34",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_hood_m.tdb"
+    },
+    {
         "name": "wm_ntshop_polo_a.tdb",
         "size": "699080",
         "path": "newthings/outfit/tex/",
@@ -50205,10 +50475,64 @@
         "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_polo_b.tdb"
     },
     {
+        "name": "wm_ntshop_polo_c.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_polo_c.tdb"
+    },
+    {
+        "name": "wm_ntshop_polo_d.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_polo_d.tdb"
+    },
+    {
+        "name": "wm_ntshop_polo_e.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_polo_e.tdb"
+    },
+    {
+        "name": "wm_ntshop_polo_f.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_polo_f.tdb"
+    },
+    {
+        "name": "wm_ntshop_polo_g.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_polo_g.tdb"
+    },
+    {
+        "name": "wm_ntshop_suit2_a.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_suit2_a.tdb"
+    },
+    {
+        "name": "wm_ntshop_suit2_b.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_suit2_b.tdb"
+    },
+    {
         "name": "wm_ntshop_suitopen_a.tdb",
         "size": "34",
         "path": "newthings/outfit/tex/",
         "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_suitopen_a.tdb"
+    },
+    {
+        "name": "wm_ntshop_suitopen_b.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_suitopen_b.tdb"
+    },
+    {
+        "name": "wm_ntshop_suitopen_c.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_suitopen_c.tdb"
     },
     {
         "name": "wm_ntshop_suit_a.tdb",
@@ -50283,6 +50607,90 @@
         "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_suit_l.tdb"
     },
     {
+        "name": "wm_ntshop_suit_m.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_suit_m.tdb"
+    },
+    {
+        "name": "wm_ntshop_suit_n.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_suit_n.tdb"
+    },
+    {
+        "name": "wm_ntshop_suit_o.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_suit_o.tdb"
+    },
+    {
+        "name": "wm_ntshop_suit_p.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_suit_p.tdb"
+    },
+    {
+        "name": "wm_ntshop_suit_q.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_suit_q.tdb"
+    },
+    {
+        "name": "wm_ntshop_suit_r.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_suit_r.tdb"
+    },
+    {
+        "name": "wm_ntshop_suit_s.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_suit_s.tdb"
+    },
+    {
+        "name": "wm_ntshop_suit_t.tdb",
+        "size": "34",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_suit_t.tdb"
+    },
+    {
+        "name": "wm_ntshop_suit_u.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_suit_u.tdb"
+    },
+    {
+        "name": "wm_ntshop_suit_v.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_suit_v.tdb"
+    },
+    {
+        "name": "wm_ntshop_suit_w.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_suit_w.tdb"
+    },
+    {
+        "name": "wm_ntshop_suit_x.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_suit_x.tdb"
+    },
+    {
+        "name": "wm_ntshop_suit_y.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_suit_y.tdb"
+    },
+    {
+        "name": "wm_ntshop_suit_z.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_suit_z.tdb"
+    },
+    {
         "name": "wm_ntshop_tee_a.tdb",
         "size": "699080",
         "path": "newthings/outfit/tex/",
@@ -50293,6 +50701,42 @@
         "size": "699080",
         "path": "newthings/outfit/tex/",
         "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_tee_b.tdb"
+    },
+    {
+        "name": "wm_ntshop_tee_c.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_tee_c.tdb"
+    },
+    {
+        "name": "wm_ntshop_tee_d.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_tee_d.tdb"
+    },
+    {
+        "name": "wm_ntshop_tee_e.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_tee_e.tdb"
+    },
+    {
+        "name": "wm_ntshop_tee_f.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_tee_f.tdb"
+    },
+    {
+        "name": "wm_ntshop_tee_g.tdb",
+        "size": "34",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_tee_g.tdb"
+    },
+    {
+        "name": "wm_ntshop_tee_h.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/wm_ntshop_tee_h.tdb"
     },
     {
         "name": "wm_pacclk_013_a.tdb",
@@ -58659,6 +59103,12 @@
         "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/_2b932d075c598b76_01_61b6.tdb"
     },
     {
+        "name": "_2bcc8c0d00f5ada1_01_61b6.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/_2bcc8c0d00f5ada1_01_61b6.tdb"
+    },
+    {
         "name": "_2c162ac850e48c28_10_7761.tdb",
         "size": "16400",
         "path": "newthings/outfit/tex/",
@@ -59049,6 +59499,12 @@
         "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/_48914d7d0facf23f_01_61b6.tdb"
     },
     {
+        "name": "_48a445a040222104_01_61b6.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/_48a445a040222104_01_61b6.tdb"
+    },
+    {
         "name": "_48c9d8ff2f4d34df_01_61b6.tdb",
         "size": "174792",
         "path": "newthings/outfit/tex/",
@@ -59191,6 +59647,12 @@
         "size": "65552",
         "path": "newthings/outfit/tex/",
         "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/_5216ba9ad8629672_10_7761.tdb"
+    },
+    {
+        "name": "_52dd1c73568a87a5_01_61b6.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/_52dd1c73568a87a5_01_61b6.tdb"
     },
     {
         "name": "_52e3eae14fc7faa0_01_61b6.tdb",
@@ -60081,6 +60543,12 @@
         "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/_86b7cb36ddc13643_01_61b6.tdb"
     },
     {
+        "name": "_86bd08530a0b3fbb_01_61b6.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/_86bd08530a0b3fbb_01_61b6.tdb"
+    },
+    {
         "name": "_86d7fb35c71d98a7_01_61b6.tdb",
         "size": "174792",
         "path": "newthings/outfit/tex/",
@@ -60735,6 +61203,12 @@
         "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/_ac155470c8fae701_01_61b6.tdb"
     },
     {
+        "name": "_acec538b157640c6_01_61b6.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/_acec538b157640c6_01_61b6.tdb"
+    },
+    {
         "name": "_acedb66150cfc951_01_61b6.tdb",
         "size": "174792",
         "path": "newthings/outfit/tex/",
@@ -60829,6 +61303,12 @@
         "size": "349560",
         "path": "newthings/outfit/tex/",
         "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/_b4443e28bb580e99_01_61b6.tdb"
+    },
+    {
+        "name": "_b47489f6765e6e1c_01_61b6.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/_b47489f6765e6e1c_01_61b6.tdb"
     },
     {
         "name": "_b5a88413033ac360_01_61b6.tdb",
@@ -61311,6 +61791,12 @@
         "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/_d80abbb957390ccd_01_61b6.tdb"
     },
     {
+        "name": "_d84418cf35541d3e_01_61b6.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/_d84418cf35541d3e_01_61b6.tdb"
+    },
+    {
         "name": "_d847491bc5cc5f3e_01_61b6.tdb",
         "size": "2760",
         "path": "newthings/outfit/tex/",
@@ -61641,6 +62127,12 @@
         "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/_ea9df2a026e58abb_10_7761.tdb"
     },
     {
+        "name": "_eb022f8cf77bc320_01_61b6.tdb",
+        "size": "699080",
+        "path": "newthings/outfit/tex/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/tex/_eb022f8cf77bc320_01_61b6.tdb"
+    },
+    {
         "name": "_ec69a7fa67a37efb_10_7761.tdb",
         "size": "1048592",
         "path": "newthings/outfit/tex/",
@@ -61963,6 +62455,18 @@
         "size": "371863",
         "path": "newthings/outfit/top/",
         "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/top/wf_c59_top.dff"
+    },
+    {
+        "name": "wf_med_coat.dff",
+        "size": "244987",
+        "path": "newthings/outfit/top/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/top/wf_med_coat.dff"
+    },
+    {
+        "name": "wf_med_nurse.dff",
+        "size": "968327",
+        "path": "newthings/outfit/top/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/top/wf_med_nurse.dff"
     },
     {
         "name": "wf_ntshop_hood.dff",
@@ -62919,6 +63423,18 @@
         "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/top/wm_c59_top.dff"
     },
     {
+        "name": "wm_med_coat.dff",
+        "size": "240147",
+        "path": "newthings/outfit/top/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/top/wm_med_coat.dff"
+    },
+    {
+        "name": "wm_med_jacket.dff",
+        "size": "922823",
+        "path": "newthings/outfit/top/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/top/wm_med_jacket.dff"
+    },
+    {
         "name": "wm_ntshop_hood.dff",
         "size": "185547",
         "path": "newthings/outfit/top/",
@@ -62941,6 +63457,12 @@
         "size": "146750",
         "path": "newthings/outfit/top/",
         "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/top/wm_ntshop_suit.dff"
+    },
+    {
+        "name": "wm_ntshop_suit2.dff",
+        "size": "146750",
+        "path": "newthings/outfit/top/",
+        "url": "https://cdn.newthingscity.app/newthings/newthings/outfit/top/wm_ntshop_suit2.dff"
     },
     {
         "name": "wm_ntshop_suitopen.dff",
@@ -64432,7 +64954,7 @@
     },
     {
         "name": "handling.cfg",
-        "size": "64182",
+        "size": "65913",
         "path": "SAMP/",
         "url": "https://aluminiumbot.github.io/handling.cfg"
     },
@@ -64444,13 +64966,13 @@
     },
     {
         "name": "main.scm",
-        "size": "97021",
+        "size": "96997",
         "path": "SAMP/",
-        "url": "https://aluminiumbot.github.io/main.scm"
+        "url": "https://cdn.newthingscity.app/newthings/SAMP/main.scm"
     },
     {
         "name": "NEWTHINGS.ide",
-        "size": "62565",
+        "size": "62638",
         "path": "SAMP/",
         "url": "https://cdn.newthingscity.app/newthings/SAMP/NEWTHINGS.ide"
     },
@@ -64857,67 +65379,67 @@
     },
     {
         "name": "NEWTHINGS04.img",
-        "size": "232845312",
+        "size": "240500736",
         "path": "texdb/",
         "url": "https://cdn.newthingscity.app/newthings/texdb/NEWTHINGS04.img"
     },
     {
         "name": "newthings05.dxt.dat",
-        "size": "455708946",
+        "size": "463119370",
         "path": "texdb/newthings05/",
         "url": "https://cdn.newthingscity.app/newthings/texdb/newthings05/newthings05.dxt.dat"
     },
     {
         "name": "newthings05.dxt.tmb",
-        "size": "148852",
+        "size": "149860",
         "path": "texdb/newthings05/",
         "url": "https://cdn.newthingscity.app/newthings/texdb/newthings05/newthings05.dxt.tmb"
     },
     {
         "name": "newthings05.dxt.toc",
-        "size": "4296",
+        "size": "4364",
         "path": "texdb/newthings05/",
         "url": "https://cdn.newthingscity.app/newthings/texdb/newthings05/newthings05.dxt.toc"
     },
     {
         "name": "newthings05.txt",
-        "size": "61062",
+        "size": "62273",
         "path": "texdb/newthings05/",
         "url": "https://cdn.newthingscity.app/newthings/texdb/newthings05/newthings05.txt"
     },
     {
         "name": "NEWTHINGS05.img",
-        "size": "273711104",
+        "size": "278749184",
         "path": "texdb/",
         "url": "https://cdn.newthingscity.app/newthings/texdb/NEWTHINGS05.img"
     },
     {
         "name": "newthings06.dxt.dat",
-        "size": "328647648",
+        "size": "328827944",
         "path": "texdb/newthings06/",
         "url": "https://cdn.newthingscity.app/newthings/texdb/newthings06/newthings06.dxt.dat"
     },
     {
         "name": "newthings06.dxt.tmb",
-        "size": "121456",
+        "size": "122368",
         "path": "texdb/newthings06/",
         "url": "https://cdn.newthingscity.app/newthings/texdb/newthings06/newthings06.dxt.tmb"
     },
     {
         "name": "newthings06.dxt.toc",
-        "size": "5672",
+        "size": "5748",
         "path": "texdb/newthings06/",
         "url": "https://cdn.newthingscity.app/newthings/texdb/newthings06/newthings06.dxt.toc"
     },
     {
         "name": "newthings06.txt",
-        "size": "76918",
+        "size": "77759",
         "path": "texdb/newthings06/",
         "url": "https://cdn.newthingscity.app/newthings/texdb/newthings06/newthings06.txt"
     },
     {
         "name": "NEWTHINGS06.img",
-        "size": "173418496",
+        "size": "173957120",
         "path": "texdb/",
         "url": "https://cdn.newthingscity.app/newthings/texdb/NEWTHINGS06.img"
     },
