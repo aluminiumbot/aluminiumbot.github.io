@@ -512,9 +512,9 @@
     },
     {
         "name": "handling.cfg",
-        "size": "65913",
+        "size": "64532",
         "path": "data/",
-        "url": "https://aluminiumbot.github.io/handling.cfg"
+        "url": "https://cdn.newthingscity.app/newthings/data/handling.cfg"
     },
     {
         "name": "info.zon",
